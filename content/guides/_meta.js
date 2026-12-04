@@ -10,6 +10,6 @@ export default {
     title: '🏛️ Правительство'
   },
   cooking: '🍖 Да будет пир',
-  dungens_and_creepers: '🏰 Подземелья и криперы'
+  dungens_and_creepers: '🏰 Подземелья и криперы',
 }
 
