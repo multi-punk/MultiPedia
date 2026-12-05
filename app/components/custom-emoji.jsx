@@ -1,10 +1,12 @@
 'use client'
 
-export function CustomEmoji({ name, size = 20, alt }) {
+export function CustomEmoji({ src, name, size = 20, alt }) {
+  const imageSrc = src ?? (name ? `/assets/emoji/${name}.png` : '')
+
   return (
     <img 
-      src={`/assets/emoji/${name}.png`}
-      alt={alt || name}
+      src={imageSrc}
+      alt={alt || name || ''}
       style={{ 
         width: `${size}px`, 
         height: `${size}px`, 
