@@ -311,7 +311,7 @@ body.multipedia-theme::before {
   --mp-media-width: 720px;
 }
 
-.multipedia-theme article main > p:not(:has(img)),
+.multipedia-theme article main > p:not(:has(img)):not(:has(video)),
 .multipedia-theme article main > ul,
 .multipedia-theme article main > ol {
   max-width: var(--mp-readable-width);
@@ -393,7 +393,8 @@ body.multipedia-theme::before {
   font-family: "JetBrains Mono", ui-monospace, monospace;
 }
 
-.multipedia-theme article main > p:has(img) {
+.multipedia-theme article main > p:has(img),
+.multipedia-theme article main > p:has(video) {
   max-width: none;
 }
 
@@ -417,6 +418,15 @@ body.multipedia-theme::before {
 
 .multipedia-theme article main > p:has(img) img {
   height: auto;
+  border-radius: var(--mp-small-radius);
+}
+
+.multipedia-theme article video {
+  display: block;
+  max-width: min(100%, var(--mp-media-width));
+  min-width: 0;
+  height: auto;
+  margin-inline: auto;
   border-radius: var(--mp-small-radius);
 }
 

@@ -1,9 +1,9 @@
 export default {
-  start: '📋 О планшете и достижениях',
-  barrier: '🌍 Граница мира',
+  achievements: 'Достижения и задания',
+  barrier: 'Граница мира',
   territory: 'Как занять территорию?',
-  chat: '💬 Чат на сервере',
-  shopblock: '🏪 Блок магазина',
+  chat: 'Чат на сервере',
+  trading: 'Торговля',
   mail: '✉️ Почтовая система',
   cardsandticket: '🪪 Билеты и карточки',
   government: {

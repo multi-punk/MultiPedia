@@ -1,0 +1,48 @@
+.list {
+  counter-reset: mp-step;
+  margin: 1rem 0 1.5rem 0.75rem;
+  padding-left: 1.5rem;
+  border-left: 1px solid var(--mp-border-2);
+}
+
+.item {
+  position: relative;
+  counter-increment: mp-step;
+  padding-bottom: 1.25rem;
+}
+
+.item:last-child {
+  padding-bottom: 0;
+}
+
+.item::before {
+  content: counter(mp-step);
+  position: absolute;
+  left: -2.35rem;
+  top: 0;
+  width: 1.65rem;
+  height: 1.65rem;
+  border-radius: 9999px;
+  background: var(--mp-panel-2);
+  border: 1px solid var(--mp-border-2);
+  color: var(--mp-ink);
+  font-size: 0.8rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.title {
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.65rem;
+  color: var(--mp-ink);
+  margin-bottom: 0.5rem;
+}
+
+.body {
+  color: var(--mp-ink);
+}
+

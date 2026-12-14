@@ -27,7 +27,7 @@ export default {
     title: 'Курс для новичков'
   },
   guides: {
-    title: 'Гайды'
+    title: 'Руководства'
   },
   items_and_blocks: {
     title: 'Предметы и Блоки'

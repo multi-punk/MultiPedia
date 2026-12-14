@@ -1,0 +1,60 @@
+---
+title: Кошелёк
+---
+
+# Кошелёк
+---
+_Эта статья  — об предмете который используеться в торговли. О ней подробно сказано тут — [Торговля](guides/shopblock)_
+<ItemInfobox
+  title="Кошелёк"
+  image="/assets/items_and_blocks/closed_purse.avif"
+  stats={[
+    { label: 'Складываемый', value: 'Нет' },
+    { label: 'Вместимость', value: 'inf' },
+  ]}
+  itemId= {["multi:close_purse","\nor","\nmulti:open_purse"]}
+>
+  <div style={{ textAlign: 'justify' }}>
+  Предмет для удобного хранения самоцветов, не имеет лимита на количества самоцветов.
+  </div>
+</ItemInfobox>
+
+## Использование
+---
+### Достать самоцветы
+<div style={{ textAlign: 'justify' }}>
+Чтобы достать самоцветы из кошелька нужно нажать ПКМ и ввести в менюшке количество.
+  <div style={{ display: 'flex', justifyContent: 'center', margin: '16px 0' }}>
+    <img
+      src="/assets/items_and_blocks/purse_gui.avif"
+      alt="Интерфейс кошелька"
+      style={{ width: '100%', maxWidth: '360px', height: 'auto', imageRendering: 'pixelated' }}
+    />
+  </div>
+  <div style ={{ textAlign: 'center' }}>
+    Интрефейс кошелька в чате
+  </div>
+</div>
+### Положить самоцветы
+<div style={{ textAlign: 'justify' }}>
+Чтобы положить самоцветы в кошелек, вам нужно нажать пкм во время присяда. После этого все самоцветы в вашем инвентаре попаду в кошелек.
+  <div style={{ display: 'flex', justifyContent: 'center', margin: '16px 0' }}>
+    <img
+      src="/assets/items_and_blocks/chat_multigems.avif"
+      alt="Интерфейс кошелька"
+    />
+  </div>
+  <div style ={{ textAlign: 'center' }}>
+  Интрефейс кошелька в чате
+  </div>
+</div>
+
+## Получение
+---
+### Создание
+<CraftRecipe
+  ingredients={["нить", "кожа", "голубой краситель"]}
+  image="/assets/begginer_course/purse_craft.webp"
+  alt="Крафт кошелька"
+/>
+

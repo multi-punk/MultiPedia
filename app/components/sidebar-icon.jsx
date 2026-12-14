@@ -10,6 +10,8 @@ export function SidebarIcon() {
       src,
       alt,
       skip,
+      width = 24,
+      height = 24,
     }) => {
       const links = document.querySelectorAll(`.nextra-sidebar a[href*="${hrefIncludes}"]`)
 
@@ -31,9 +33,10 @@ export function SidebarIcon() {
         icon.alt = alt
         icon.className = 'custom-sidebar-icon'
         icon.style.cssText = `
-            width: 24px;
-            height: 24px;
-            min-width: 24px;
+            width: ${width}px;
+            height: ${height}px;
+            min-width: ${width}px;
+            object-fit: fill;
           `
 
         if (link.firstChild) {
@@ -52,10 +55,40 @@ export function SidebarIcon() {
       })
 
       injectSidebarIcon({
+        hrefIncludes: 'guides/achievements',
+        textMatch: (t) => t === 'Достижения и задания' || t?.includes('Достижения и задания'),
+        src: '/assets/guides/achievements/achievements_logo.avif',
+        alt: 'Манускрипт',
+      })      
+
+      injectSidebarIcon({
+        hrefIncludes: 'guides/barrier',
+        textMatch: (t) => t === 'Граница мира' || t?.includes('Граница мира'),
+        src: '/assets/begginer_course/map.png',
+        alt: 'Карта',
+      })
+
+      injectSidebarIcon({
         hrefIncludes: 'guides/territory',
         textMatch: (t) => t === 'Как занять территорию?' || t?.includes('Как занять территорию?'),
         src: '/assets/guides/territory/territory_staff.png',
         alt: 'Посох регистрации территории',
+      })
+
+      injectSidebarIcon({
+        hrefIncludes: 'guides/chat',
+        textMatch: (t) => t === 'Чат на сервере' || t?.includes('Чат на сервере'),
+        src: '/assets/guides/chat/chat_logo.avif',
+        alt: 'Лого чата',
+      })
+
+      injectSidebarIcon({
+        hrefIncludes: 'guides/trading',
+        textMatch: (t) => t === 'Торговля' || t?.includes('Торговля'),
+        src: '/assets/guides/trading/trade_logo.avif',
+        alt: 'Лого торговли',
+        width: 40,
+        height: 20,
       })
 
       injectSidebarIcon({
@@ -95,10 +128,46 @@ export function SidebarIcon() {
       })
 
       injectSidebarIcon({
-        hrefIncludes: 'multigem',
+        hrefIncludes: 'items_and_blocks/multigem',
         textMatch: (t) => t === 'Самоцвет' || t?.includes('Самоцвет'),
         src: '/assets/items_and_blocks/multi_gem.png',
         alt: 'Самоцвет',
+        skip: (link) =>
+          !!link.querySelector('img[src*="items_and_blocks"]'),
+      })
+
+      injectSidebarIcon({
+        hrefIncludes: 'items_and_blocks/stack_of_multigems',
+        textMatch: (t) => t === 'Стопка самоцветов' || t?.includes('Стопка самоцветов'),
+        src: '/assets/items_and_blocks/stack_of_multigems.avif',
+        alt: 'Стопка самоцветов',
+        skip: (link) =>
+          !!link.querySelector('img[src*="items_and_blocks"]'),
+      })
+
+      injectSidebarIcon({
+        hrefIncludes: 'items_and_blocks/block_of_multigems',
+        textMatch: (t) => t === 'Блок самоцветов' || t?.includes('Блок самоцветов'),
+        src: '/assets/items_and_blocks/block_of_multigems.avif',
+        alt: 'Блок самоцветов',
+        skip: (link) =>
+          !!link.querySelector('img[src*="items_and_blocks"]'),
+      })
+
+      injectSidebarIcon({
+        hrefIncludes: 'items_and_blocks/gem_bag',
+        textMatch: (t) => t === 'Сумка с самоцветами' || t?.includes('Сумка с самоцветами'),
+        src: '/assets/items_and_blocks/bag_multigems_logo.avif',
+        alt: 'Сумка с самоцветами',
+        skip: (link) =>
+          !!link.querySelector('img[src*="items_and_blocks"]'),
+      })
+
+      injectSidebarIcon({
+        hrefIncludes: 'items_and_blocks/purse',
+        textMatch: (t) => t === 'Кошелёк' || t?.includes('Кошелёк'),
+        src: '/assets/items_and_blocks/closed_purse.avif',
+        alt: 'Кошелёк',
         skip: (link) =>
           !!link.querySelector('img[src*="items_and_blocks"]'),
       })
