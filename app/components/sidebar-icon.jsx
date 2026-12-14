@@ -76,10 +76,17 @@ export function SidebarIcon() {
       })
 
       injectSidebarIcon({
+        hrefIncludes: 'guides/chat',
+        textMatch: (t) => t === 'Чат на сервере' || t?.includes('Чат на сервере'),
+        src: '/assets/guides/chat/chat_logo.avif',
+        alt: 'Лого чата',
+      })
+
+      injectSidebarIcon({
         hrefIncludes: 'guides/trading',
         textMatch: (t) => t === 'Торговля' || t?.includes('Торговля'),
         src: '/assets/guides/trading/trade_logo.avif',
-        alt: 'лого торговли',
+        alt: 'Лого торговли',
         width: 40,
         height: 20,
       })
