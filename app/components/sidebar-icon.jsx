@@ -55,6 +55,20 @@ export function SidebarIcon() {
       })
 
       injectSidebarIcon({
+        hrefIncludes: 'guides/achievements',
+        textMatch: (t) => t === 'Достижения и задания' || t?.includes('Достижения и задания'),
+        src: '/assets/guides/achievements/achievements_logo.avif',
+        alt: 'Манускрипт',
+      })      
+
+      injectSidebarIcon({
+        hrefIncludes: 'guides/barrier',
+        textMatch: (t) => t === 'Граница мира' || t?.includes('Граница мира'),
+        src: '/assets/begginer_course/map.png',
+        alt: 'Карта',
+      })
+
+      injectSidebarIcon({
         hrefIncludes: 'guides/territory',
         textMatch: (t) => t === 'Как занять территорию?' || t?.includes('Как занять территорию?'),
         src: '/assets/guides/territory/territory_staff.png',

@@ -1,6 +1,6 @@
 export default {
-  start: '🏆 Достижения и задания',
-  barrier: '🌍 Граница мира',
+  achievements: 'Достижения и задания',
+  barrier: 'Граница мира',
   territory: 'Как занять территорию?',
   chat: '💬 Чат на сервере',
   trading: 'Торговля',
