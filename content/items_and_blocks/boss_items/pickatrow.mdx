@@ -1,0 +1,85 @@
+---
+title: Хваторанг
+---
+
+# Хваторанг
+---
+_Эта статья — об предмете который относиться к тематике боссов. Подробнее о самом боссе сказано тут — [Босс тотемник](/guides/dungens_and_creepers/boss-totemnik)_
+
+<ItemInfobox
+  title="Хваторанг"
+  image="/assets/dungeons_and_creepers/pickatrow_icon.png"
+  type="Инструмент"
+  stats={[
+    { label: 'Складываемый', value: 'Нет' },
+    { label: 'Уровни', value: 'I – III' },
+    { label: 'Зачарования', value: 'Неразрушимость, Починка' },
+  ]}
+>
+  <div style={{ textAlign: 'justify' }}>
+  Инструмент, создаваемый из [зелёного ядра](/items_and_blocks/boss_items/green_boss_core) 
+  Сочетает в себе оружие дальнего боя и утилитарный инструмент для добычи блоков и сбора предметов.
+  </div>
+</ItemInfobox>
+
+## Использование
+---
+### Добыча блоков и сбор предметов
+<div style={{ textAlign: 'justify' }}>
+При броске разрушает блоки на расстоянии и приносит их владельцу, 
+а также собирает лежащие на земле предметы и возвращает их к игроку.
+</div>
+
+### Бой на расстоянии
+<div style={{ textAlign: 'justify' }}>
+Наносит урон мобам на дистанции, 
+а при добивании цели автоматически приносит игроку всю выпавшую с неё добычу.
+</div>
+
+### Уровни улучшения
+<div style={{ textAlign: 'justify' }}>
+Всего существует 3 уровня Хваторанга, каждый следующий создаётся из предыдущего:
+  <div style={{ textAlign: 'left' }}>
+  - **Уровень I** — базовые урон и скорость полёта, разрушение блоков и сбор предметов.
+  - **Уровень II** — увеличенная скорость полёта и повышенный урон.
+  - **Уровень III** — максимальные скорость и урон, а при попадании цель дополнительно поджигается.
+  </div>
+Хваторанг также можно зачаровать на **Неразрушимость** и **Починку**.
+</div>
+
+## Получение
+---
+### Создание
+<CraftRecipe
+  recipes={[
+    {
+      ingredients: [
+        { name: 'Зелёное ядро', count: 1, href: '/items_and_blocks/boss_items/green_boss_core' },
+        { name: 'Доски', count: 2 },
+        { name: 'Осколок обсидиана', count: 2, href: '/guides/cooking/ingredients#обсидиановый-нож' },
+      ],
+      image: '/assets/dungeons_and_creepers/pickatrow.webp',
+      alt: 'Крафт Хваторанга I',
+    },
+    {
+      ingredients: [
+        { name: 'Хваторанг I', count: 1 },
+        { name: 'Зелёное ядро', count: 1, href: '/items_and_blocks/boss_items/green_boss_core' },
+        { name: 'Алмаз', count: 1 },
+        { name: 'Голубая шерсть', count: 1 },
+      ],
+      image: '/assets/dungeons_and_creepers/pickatrow_lvl2.webp',
+      alt: 'Крафт Хваторанга II',
+    },
+    {
+      ingredients: [
+        { name: 'Хваторанг II', count: 1 },
+        { name: 'Зелёное ядро', count: 1, href: '/items_and_blocks/boss_items/green_boss_core' },
+        { name: 'Незеритовый слиток', count: 1 },
+        { name: 'Фиолетовая шерсть', count: 1 },
+      ],
+      image: '/assets/dungeons_and_creepers/pickatrow_lvl3.webp',
+      alt: 'Крафт Хваторанга III',
+    },
+  ]}
+/>

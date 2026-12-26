@@ -10,6 +10,7 @@ export function CustomEmoji({ src, name, size = 20, alt }) {
       style={{ 
         width: `${size}px`, 
         height: `${size}px`, 
+        objectFit: 'contain',
         imageRendering: 'pixelated',
         display: 'inline-block',
         verticalAlign: 'middle',

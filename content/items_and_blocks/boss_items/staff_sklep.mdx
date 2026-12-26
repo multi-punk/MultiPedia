@@ -1,0 +1,79 @@
+---
+title: Посох склепа
+---
+
+# Посох склепа
+---
+_Эта статья — об предмете который относиться к тематике боссов. Подробнее о самом боссе сказано тут — [Босс склеп](/guides/dungens_and_creepers/boss-sklep)_
+
+<ItemInfobox
+  title="Посох склепа"
+  image="/assets/dungeons_and_creepers/staff_sklep_icon.png"
+  type="Инструмент"
+  stats={[
+    { label: 'Складываемый', value: 'Нет' },
+    { label: 'Уровни', value: 'I – III' },
+    { label: 'Зачарования', value: 'Неразрушимость, Починка' },
+  ]}
+>
+  <div style={{ textAlign: 'justify' }}>
+  Магическое оружие дальнего боя, создаваемое из [жёлтого ядра](/items_and_blocks/boss_items/yellow_boss_core).
+  </div>
+</ItemInfobox>
+
+## Использование
+---
+### Бой на расстоянии
+<div style={{ textAlign: 'justify' }}>
+Выпускает самонаводящийся магический снаряд, преследующий выбранную цель. 
+Подходит как для открытого боя на дистанции, так и для поддержки союзников.
+</div>
+
+### Уровни улучшения
+<div style={{ textAlign: 'justify' }}>
+Посох имеет **3 уровня улучшения**, каждый следующий создаётся из предыдущего:
+  <div style={{ textAlign: 'left' }}>
+  - **Уровень I** — стандартный самонаводящийся снаряд со средним уроном.
+  - **Уровень II** — повышенные урон и скорость снаряда, добавляется урон по области вокруг цели.
+  - **Уровень III** — при попадании под целью появляется магическая лужа, наносящая длительный урон по области.
+  </div>
+Посох склепа можно зачаровать на **Неразрушимость** и **Починку**.
+</div>
+
+## Получение
+---
+### Создание
+<CraftRecipe
+  recipes={[
+    {
+      ingredients: [
+        { name: 'Жёлтое ядро', count: 1, href: '/items_and_blocks/boss_items/yellow_boss_core' },
+        { name: 'Осколок обсидиана', count: 2, href: '/guides/cooking/ingredients#обсидиановый-нож' },
+        { name: 'Кость', count: 1 },
+        { name: 'Железный слиток', count: 1 },
+      ],
+      image: '/assets/dungeons_and_creepers/staff_sklep.webp',
+      alt: 'Крафт Посоха склепа I',
+    },
+    {
+      ingredients: [
+        { name: 'Посох склепа I', count: 1 },
+        { name: 'Жёлтое ядро', count: 1, href: '/items_and_blocks/boss_items/yellow_boss_core' },
+        { name: 'Алмаз', count: 1 },
+        { name: 'Голубая шерсть', count: 1 },
+      ],
+      image: '/assets/dungeons_and_creepers/staff_sklep_lvl2.webp',
+      alt: 'Крафт Посоха склепа II',
+    },
+    {
+      ingredients: [
+        { name: 'Посох склепа II', count: 1 },
+        { name: 'Жёлтое ядро', count: 1, href: '/items_and_blocks/boss_items/yellow_boss_core' },
+        { name: 'Незеритовый слиток', count: 1 },
+        { name: 'Фиолетовая шерсть', count: 1 },
+      ],
+      image: '/assets/dungeons_and_creepers/staff_sklep_lvl3.webp',
+      alt: 'Крафт Посоха склепа III',
+    },
+  ]}
+/>

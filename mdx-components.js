@@ -6,6 +6,7 @@ import { CopyText } from './app/components/copy-text'
 import { ItemInfobox } from './app/components/item-infobox'
 import { CraftRecipe } from './app/components/craft-recipe'
 import { StepList, StepItem } from './app/components/step-list'
+import { ArticleLink } from './app/components/article-link'
 
 const themeComponents = getThemeComponents()
 
@@ -20,6 +21,7 @@ export function useMDXComponents(components) {
     CraftRecipe,
     StepList,
     StepItem,
+    ArticleLink,
     ...components,
   }
 }

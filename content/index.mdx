@@ -12,10 +12,10 @@ import { LatestNews } from '../app/components/latest-news'
 
 <div className="mp-home-hero">
   <div>
-    <p className="mp-home-lead">{"База знаний сервера: старт для новичков, правила, гайды по механикам, предметы, подземелья и полезные заметки от игроков."}</p>
+    <p className="mp-home-lead">{"База знаний сервера: старт для новичков, правила, руководства по механикам, предметы, подземелья и полезные заметки от игроков."}</p>
     <div className="mp-home-actions">
       <a className="mp-home-button primary" href="/begginer_course">Начать новичку</a>
-      <a className="mp-home-button" href="/guides">Открыть гайды</a>
+      <a className="mp-home-button" href="/guides">Открыть руководства</a>
     </div>
   </div>
   <img src="/assets/mainPage.webp" alt="MultiPunk" />
@@ -48,7 +48,7 @@ import { LatestNews } from '../app/components/latest-news'
     href="/begginer_course"
   />
   <Cards.Card
-    title="🛠️ Гайды"
+    title="🛠️ Руководства"
     description="Территории, почта, чат, магазин, готовка, подземелья и боссы."
     href="/guides"
   />
@@ -58,7 +58,8 @@ import { LatestNews } from '../app/components/latest-news'
     href="/items_and_blocks"
   />
   <Cards.Card
-    title="📜 Правила"
+    icon={<CustomEmoji src="/assets/guides/achievements/achievements_logo.avif" size={32} alt="Манускрипт" />}
+    title="Правила"
     description="Коротко о том, как играть спокойно и не ловить неприятности."
     href="/rules"
   />
