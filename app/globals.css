@@ -289,8 +289,22 @@ body.multipedia-theme::before {
   color: var(--mp-ink);
 }
 
-.multipedia-theme .nextra-sidebar img.custom-sidebar-icon {
-  image-rendering: pixelated;
+.multipedia-theme .nextra-sidebar li > a.has-custom-sidebar-icon,
+.multipedia-theme .nextra-sidebar li > button.has-custom-sidebar-icon,
+.multipedia-theme .nextra-mobile-nav li > a.has-custom-sidebar-icon,
+.multipedia-theme .nextra-mobile-nav li > button.has-custom-sidebar-icon {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 8px !important;
+  line-height: 1.3 !important;
+}
+
+.multipedia-theme .nextra-sidebar li > a.has-custom-sidebar-icon > svg,
+.multipedia-theme .nextra-sidebar li > button.has-custom-sidebar-icon > svg,
+.multipedia-theme .nextra-mobile-nav li > a.has-custom-sidebar-icon > svg,
+.multipedia-theme .nextra-mobile-nav li > button.has-custom-sidebar-icon > svg {
+  margin-left: auto;
 }
 
 .multipedia-theme article {
@@ -344,11 +358,40 @@ body.multipedia-theme::before {
   scroll-margin-top: 110px;
 }
 
-.multipedia-theme article h3 {
+.multipedia-theme article h3:not([style^="visibility:"]) {
   margin: 24px 0 10px !important;
   color: var(--mp-ink) !important;
-  font-size: 16.5px !important;
+  font-size: 18px !important;
   font-weight: 700 !important;
+  line-height: 1.35;
+  scroll-margin-top: 110px;
+}
+
+.multipedia-theme article h4 {
+  margin: 18px 0 8px !important;
+  color: var(--mp-ink) !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  line-height: 1.4;
+  scroll-margin-top: 110px;
+}
+
+.multipedia-theme article h5 {
+  margin: 16px 0 6px !important;
+  color: var(--mp-ink) !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  line-height: 1.45;
+  scroll-margin-top: 110px;
+}
+
+.multipedia-theme article h6 {
+  margin: 14px 0 6px !important;
+  color: var(--mp-ink-dim) !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  line-height: 1.45;
+  scroll-margin-top: 110px;
 }
 
 .multipedia-theme article p,
@@ -559,6 +602,17 @@ body.multipedia-theme::before {
   border-radius: var(--mp-panel-radius);
   background: var(--mp-panel-2);
   text-decoration: none !important;
+  transition: border-color 0.12s ease, transform 0.12s ease, background 0.12s ease;
+}
+
+.mp-home-steps a:hover,
+.mp-home-steps a:focus-visible,
+.mp-home-feature-grid > div:hover,
+.mp-home-news a:hover,
+.mp-home-news a:focus-visible {
+  border-color: var(--mp-accent);
+  background: color-mix(in srgb, var(--mp-panel-2) 84%, var(--mp-accent) 16%);
+  transform: translateY(-2px);
 }
 
 .mp-home-steps a {
@@ -884,13 +938,11 @@ img.emoji {
 }
 
 .custom-sidebar-icon {
-  display: inline-block !important;
-  width: 24px;
-  height: 24px;
-  min-width: 24px;
-  margin-right: 6px !important;
-  vertical-align: -6px !important;
-  image-rendering: pixelated !important;
+  display: block;
+  flex-shrink: 0;
+  object-fit: contain;
+  image-rendering: pixelated;
+  pointer-events: none;
 }
 
 @media (max-width: 1024px) {
@@ -972,7 +1024,10 @@ img.emoji {
   .multipedia-theme article li,
   .multipedia-theme article h1,
   .multipedia-theme article h2,
-  .multipedia-theme article h3 {
+  .multipedia-theme article h3,
+  .multipedia-theme article h4,
+  .multipedia-theme article h5,
+  .multipedia-theme article h6 {
     overflow-wrap: anywhere;
   }
 
@@ -1008,6 +1063,10 @@ img.emoji {
 
   .multipedia-theme article h2 {
     font-size: 20px !important;
+  }
+
+  .multipedia-theme article h3:not([style^="visibility:"]) {
+    font-size: 17px !important;
   }
 
   .multipedia-theme footer {

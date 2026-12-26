@@ -1,0 +1,23 @@
+.normalLink {
+  color: var(--mp-accent-text);
+  text-decoration-color: var(--mp-accent-line);
+  text-underline-offset: 3px;
+}
+
+.missingLink,
+:global(.multipedia-theme article) a.missingLink:not(:global(.nextra-card)) {
+  color: #f87171;
+  text-decoration-color: rgba(239, 68, 68, 0.48);
+  text-underline-offset: 3px;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+.missingLink:hover,
+:global(.multipedia-theme article) a.missingLink:not(:global(.nextra-card)):hover {
+  color: #fca5a5;
+}
+
+.missingLink :global(strong),
+:global(.multipedia-theme article) a.missingLink :global(strong) {
+  color: inherit;
+}

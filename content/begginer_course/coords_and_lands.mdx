@@ -1,83 +1,79 @@
-import { Callout, Steps } from 'nextra/components'
-import { Cards } from 'nextra/components'
+import { Callout, Cards, Steps } from 'nextra/components'
 
 # Координаты и территории
 
-<div style ={{ textAlign: 'justify' }}>
+<div style={{ textAlign: 'justify' }}>
 В момент захода на сервер ты увидишь, что на сервере нет координат.
 Это сделано специально — чтобы сохранить атмосферу выживания и добавить чуток иммерсивности.
 Чтобы увидеть их, возьми **компас** и положи его в **хотбар**, координаты появятся в правом верхнем углу экрана.
 Если ищешь место под базу — обращай внимание на название территории,
 чтобы случайно не поселиться на **занятой** территории.
-</div>
 <br />
-
-<div style ={{ textAlign: 'center' }}>
-Интрефейс компаса, координаты X, Y, Z
+  <div style={{ textAlign: 'center' }}>
+  Интрефейс компаса, координаты X, Y, Z
+  </div>
+  <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
+    <img
+      src="/assets/begginer_course/compass_gui.avif"
+      alt="compass_gui"
+      width={342}
+      style={{ imageRendering: 'pixelated' }}
+    />
+  </div>
 </div>
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <img
-    src="/assets/begginer_course/compass_gui.avif"
-    alt="compass_gui"
-    width={342}
-    style={{ imageRendering: 'pixelated' }}
-  />
-</div>
----
 
 ## Границы мира
-
-<div style ={{ textAlign: 'justify' }}>
+<div style={{ textAlign: 'justify' }}>
 Мир на MultiPunk не бесконечен.
 У каждого измерения есть **граница**, за которую ты не можешь заходить.
 Актуальные координаты границ можно узнать в разделе о границах.
 </div>
+
 <Cards>
   <Cards.Card
     icon={<CustomEmoji src="/assets/begginer_course/map.png" size={32} alt="иконка_карты" />}
     title="Граница мира"
     href="/guides/barrier"
   />
-</Cards> 
-
----
+</Cards>
 
 ## Что такое территории
-
-<div style ={{ textAlign: 'justify' }}>
+<div style={{ textAlign: 'justify' }}>
 Территории — это **не приват**, а способ показать, что участок принадлежит тебе.
 Они помогают избежать конфликтов и доказывают, что место занято.
 Если ты хочешь построить базу, **убедись, что место уже не занято кем-то**,
 а затем можешь создать свою территорию.
 </div>
 
-
 <Callout type="warning">
 Механника территории не является **защитой от грифа**, а указывает другим игрокам, что данная область занята.
 </Callout>
 
----
-
 ## Регистрация территории
-
-<div style ={{ textAlign: 'justify' }}>
+<div style={{ textAlign: 'justify' }}>
 Когда ты нашёл место и готов закрепить его за собой —
 тебе понадобится **посох территории**.
+<br />
+  <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
+    <img
+      src="/assets/guides/territory/staff_registr.webp"
+      alt="staff_registr"
+    />
+  </div>
 </div>
-
-![staff_registr](/assets/guides/territory/staff_registr.webp)
 
 <Steps>
 
 ### Возьми посох в руки
-<div style ={{ textAlign: 'justify' }}>
+<div style={{ textAlign: 'justify' }}>
 Открой меню территории, и нажми на кнопку **Создать территорию**
 </div>
 
 ### Выбери точки региона
-<div style ={{ textAlign: 'justify' }}>
+<div style={{ textAlign: 'justify' }}>
 Когда ты попал в режим **черчения** территории, ты выбираешь первую точку и вторую, область которую ты хочешь зарегистрировать будет выделена желтым контуром.
 </div>
+
 <Callout type="info">
 Минимальний площадь территории — 255 блоков.
 При выборе точек не нужно учитывать высоту —
@@ -85,17 +81,17 @@ import { Cards } from 'nextra/components'
 </Callout>
 
 ### Заверши регистрацию
-<div style ={{ textAlign: 'justify' }}>
+<div style={{ textAlign: 'justify' }}>
 После выбора точек появится **меню регистрации**, где можно ввести название территории.
 Подтверди выбор, и регион будет создан.
 </div>
+
 <Callout>
 Если вы хотите выйти из режима черчения территории, то просто **присядьте** и нажмите **ПКМ**.
 </Callout>
 
 </Steps>
 
----
 <Callout type="info">
 Больше информации можно найти в [руководстве о территориях](/guides/territory).
 </Callout>

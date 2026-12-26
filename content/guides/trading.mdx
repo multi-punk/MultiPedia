@@ -1,7 +1,10 @@
-import { Callout, Steps } from 'nextra/components'
+import { Callout } from 'nextra/components'
 
 # Торговля
+
+<div style={{ textAlign: 'justify' }}>
 В данной статье описаны основная информация про торговлю на сервере. Как пользоваться магазином, кто и что регулирует торговлю.
+</div>
 
 ## Места торговли
 <div style={{ textAlign: 'justify' }}>
@@ -15,16 +18,16 @@ import { Callout, Steps } from 'nextra/components'
 
 ## Блок магазина
 <div style={{ textAlign: 'justify' }}>
-Для того чтобы торговать вам понадобисться [блок магазина](/items_and_blocks/shop_block) и товар который вы хотите продать.
+Для того чтобы торговать вам понадобисться [блок магазина](/items_and_blocks/trading_items/shop_block) и товар который вы хотите продать.
 </div>
 
 <Callout>
 Обращайте внимание на всплывающее уведомление об ошибке, прочитав его в 99% случаев вы сможете самостоятельно решить проблему.
-<br /> 
+<br />
   <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
     <img
-    src="/assets/guides/trading/error.avif"
-    alt="error"
+      src="/assets/guides/trading/error.avif"
+      alt="error"
     />
   </div>
   <div style={{ textAlign: 'center' }}>
@@ -102,17 +105,18 @@ import { Callout, Steps } from 'nextra/components'
 <div style={{ textAlign: 'justify' }}>
 Самоцветы не являються обязательными, вы в праве поставить свою валюту за которую вы готовы продать товар. 
 Чтобы поменять её, вам нужно взять ту валюту которую вы хотите использвать и нажать ПКМ по своему магазину.
-</div>
-<div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
-      <img
-        src="/assets/guides/trading/change_currency.avif"
-        alt="last_step_shopblock"
-        style={{ width: '100%', maxWidth: '500px', height: 'auto' }}
-      />
-</div>
 <br />
-<div style={{ textAlign: 'center' }}>
-Изменённая валюта
+  <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
+    <img
+      src="/assets/guides/trading/change_currency.avif"
+      alt="last_step_shopblock"
+      style={{ width: '100%', maxWidth: '500px', height: 'auto' }}
+    />
+  </div>
+<br />
+  <div style={{ textAlign: 'center' }}>
+  Изменённая валюта
+  </div>
 </div>
 
 ### Перемещение магазина
@@ -120,13 +124,13 @@ import { Callout, Steps } from 'nextra/components'
 Вы решили переместить магазин? Вам нужно будет его сломать.
 Если в нем был товар либо выручка, то после его поломки появиться сфера, из которой вы в течении 1 недели сможете забарть свою выручку и предметы.
 <br />
-<div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
-  <img
-    src="/assets/guides/trading/sphere.avif"
-    alt="sphere_shopblock"
-    style={{ width: '100%', maxWidth: '500px', height: 'auto' }}
-  />
-</div>
+  <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
+    <img
+      src="/assets/guides/trading/sphere.avif"
+      alt="sphere_shopblock"
+      style={{ width: '100%', maxWidth: '500px', height: 'auto' }}
+    />
+  </div>
 <br />
   <div style={{ textAlign: 'center' }}>
   Сфера после разушения магазина
@@ -138,21 +142,20 @@ import { Callout, Steps } from 'nextra/components'
 Если вы не хотите каждый раз приходить к магазину и вручную забирать выручку, 
 вы можете привязать свой банковский счет к магазину и получать **самоцветы** сразу на карту.
 Блок магазина чуток изменит свой вид.
-</div>
 <br />
-<div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
-      <img
-        src="/assets/guides/trading/acquiring.avif"
-        alt="last_step_shopblock"
-        style={{ width: '100%', maxWidth: '500px', height: 'auto' }}
-      />
-</div>
-<br />
-<div style={{ textAlign: 'center' }}>
-Подключенный эквайринг
-<Callout type="warning">
-  <div style={{ textAlign: 'left' }}>
-  Внимание! У вас автоматически смениться валюта на самоцветы
+  <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
+    <img
+      src="/assets/guides/trading/acquiring.avif"
+      alt="last_step_shopblock"
+      style={{ width: '100%', maxWidth: '500px', height: 'auto' }}
+    />
   </div>
-</Callout>
+<br />
+  <div style={{ textAlign: 'center' }}>
+  Подключенный эквайринг
+  </div>
 </div>
+
+<Callout type="warning">
+Внимание! У вас автоматически смениться валюта на самоцветы
+</Callout>

@@ -1,0 +1,39 @@
+---
+title: Почта
+asIndexPage: true
+---
+
+import { Cards } from 'nextra/components'
+
+# Почта
+
+Предметы и блоки почтовой системы сервера для отправки сообщений и предметов между игроками.
+
+<Cards>
+  <Cards.Card
+    title={
+      <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+        <img
+          src="/assets/guides/mail/mail_logo.avif"
+          alt="Почтовый ящик"
+          style={{ width: '20px', height: '20px', imageRendering: 'pixelated' }}
+        />
+        <span>Почтовый ящик</span>
+      </div>
+    }
+    href="/items_and_blocks/mail/mailbox"
+  />
+  <Cards.Card
+    title={
+      <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+        <img
+          src="/assets/emoji/mail_item.png"
+          alt="Письмо"
+          style={{ width: '20px', height: '20px', imageRendering: 'pixelated' }}
+        />
+        <span>Письмо</span>
+      </div>
+    }
+    href="/items_and_blocks/mail/letter"
+  />
+</Cards>

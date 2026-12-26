@@ -4,7 +4,7 @@ export default {
   territory: 'Как занять территорию?',
   chat: 'Чат на сервере',
   trading: 'Торговля',
-  mail: '✉️ Почтовая система',
+  mail: 'Почтовая система',
   cardsandticket: '🪪 Билеты и карточки',
   government: {
     title: '🏛️ Правительство'

@@ -4,6 +4,17 @@ export default {
     title: "Главная",
     display: "hidden"
   },
+  in_development: {
+    title: "Статья в разработке",
+    display: "hidden",
+    theme: {
+      toc: false,
+      pagination: false,
+      breadcrumb: false,
+      timestamp: false,
+      layout: "full"
+    }
+  },
   blog: {
     title: "Новости",
     type: "page",
